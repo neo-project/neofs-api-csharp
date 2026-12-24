@@ -4,6 +4,8 @@ The purpose of NEO vulnerability bounty program is to be proactive about blockch
 
 First, it is recommended to read the following page https://neo.org/dev/bounty, if you find a security vulnerability in NEO, please report it as indicated on that page.
 
+Low-severity findings are outside the scope of the Neo vulnerability bounty program and are not eligible for monetary rewards.
+
 Please withhold public disclosure until the security team has addressed the vulnerability and it has been solved.
 
 We appreciate your efforts to responsibly disclose your findings, and we will make every effort to acknowledge your contributions.
